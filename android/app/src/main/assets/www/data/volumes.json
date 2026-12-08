@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "titleEn": "Greetings & Introductions",
+    "titleAr": "التحيات والتعارف"
+  },
+  {
+    "id": 2,
+    "titleEn": "Daily Life & Routines",
+    "titleAr": "الحياة اليومية والروتين"
+  },
+  {
+    "id": 3,
+    "titleEn": "Family & Friends",
+    "titleAr": "الأسرة والأصدقاء"
+  },
+  {
+    "id": 4,
+    "titleEn": "Food, Shopping & Money",
+    "titleAr": "الطعام والتسوق والمال"
+  },
+  {
+    "id": 5,
+    "titleEn": "Home, Work & Study",
+    "titleAr": "المنزل والعمل والدراسة"
+  },
+  {
+    "id": 6,
+    "titleEn": "Travel & Transportation",
+    "titleAr": "السفر والمواصلات"
+  },
+  {
+    "id": 7,
+    "titleEn": "Feelings & Social Situations",
+    "titleAr": "المشاعر والمواقف الاجتماعية"
+  },
+  {
+    "id": 8,
+    "titleEn": "Phone, Internet & Technology",
+    "titleAr": "الهاتف والإنترنت والتكنولوجيا"
+  },
+  {
+    "id": 9,
+    "titleEn": "Problems, Services & Everyday Situations",
+    "titleAr": "المشكلات والخدمات والمواقف اليومية"
+  },
+  {
+    "id": 10,
+    "titleEn": "Natural Conversations & Opinions",
+    "titleAr": "المحادثات الطبيعية والآراء"
+  }
+]

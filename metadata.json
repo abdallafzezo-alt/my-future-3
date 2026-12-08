@@ -1,0 +1,6 @@
+{
+  "name": "Mostaqbalak",
+  "description": "Mostaqbalak (مستقبلك) — Futuristic offline-first 5,000-sentence English learning game with a Siri-inspired holographic orb and local 10-language assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

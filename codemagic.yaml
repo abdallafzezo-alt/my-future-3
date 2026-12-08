@@ -1,0 +1,37 @@
+workflows:
+  android-apk:
+    name: Mostaqbalak Android APK
+    max_build_duration: 30
+    instance_type: linux_x2
+    environment:
+      java: 17
+    scripts:
+      - name: Sync Web Bundle (if Node is available)
+        script: |
+          if [ -f package.json ] && command -v npm >/dev/null 2>&1; then
+            npm ci || npm install
+            npm run build
+            rm -rf android/app/src/main/assets/www
+            mkdir -p android/app/src/main/assets/www
+            cp -R dist/* android/app/src/main/assets/www/
+            rm -f android/app/src/main/assets/www/*.zip
+          fi
+      - name: Setup Gradle Wrapper
+        script: |
+          cd android
+          if [ ! -f gradlew ] || [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
+            if command -v gradle >/dev/null 2>&1; then
+              gradle wrapper --gradle-version 8.9
+            fi
+          fi
+          chmod +x gradlew || true
+      - name: Build Android APKs (Release & Debug)
+        script: |
+          cd android
+          if [ -f gradlew ]; then
+            ./gradlew assembleRelease assembleDebug --no-daemon
+          else
+            gradle assembleRelease assembleDebug --no-daemon
+          fi
+    artifacts:
+      - android/app/build/outputs/apk/**/*.apk
